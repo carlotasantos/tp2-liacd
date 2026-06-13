@@ -1,0 +1,19 @@
+{
+  "inspection_id": "INS_5A5819C65E45",
+  "timestamp": "2026-06-13T00:03:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\004.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.98,
+  "products_detected": [
+    "frutos secos",
+    "snacks",
+    "gomas",
+    "leguminosas"
+  ],
+  "model_reasoning": "Prateleira extremamente bem organizada e totalmente reposta. Todos os produtos estão alinhados em colunas verticais consistentes, sem lacunas, embalagens danificadas ou produtos fora do lugar. O nível de stock é excelente em todas as secções.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

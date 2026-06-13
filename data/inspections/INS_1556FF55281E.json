@@ -1,0 +1,46 @@
+{
+  "inspection_id": "INS_1556FF55281E",
+  "timestamp": "2026-06-13T00:03:15Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\dirty_disorganized\\039.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "prateleira central, lado esquerdo",
+      "severity": "medium",
+      "description": "Espaço vazio significativo na prateleira central, onde faltam várias unidades de produto.",
+      "confidence": 0.85,
+      "affected_area_pct": 0.12
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "empty_shelf",
+      "location": "prateleira inferior, secção central",
+      "severity": "medium",
+      "description": "Lacuna de stock na zona central da prateleira inferior.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.08
+    },
+    {
+      "issue_id": "ISS_003",
+      "type": "misaligned",
+      "location": "prateleira central, lado direito",
+      "severity": "low",
+      "description": "Produtos desalinhados e misturados na secção de embalagens flexíveis.",
+      "confidence": 0.7,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.82,
+  "products_detected": [
+    "noodles",
+    "sopas instantâneas",
+    "snacks"
+  ],
+  "model_reasoning": "A prateleira apresenta um bom nível de preenchimento geral, mas com lacunas pontuais de stock (empty_shelf) na prateleira central e inferior, além de um ligeiro desalinhamento de produtos à direita. O fill rate global situa-se na faixa de warning.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

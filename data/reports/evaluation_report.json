@@ -1,0 +1,1218 @@
+{
+  "config": {
+    "images_dir": "data\\images",
+    "ground_truth": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\ground_truth.json",
+    "strategies": [
+      "zero_shot",
+      "cot_visual",
+      "few_shot"
+    ],
+    "judge": true
+  },
+  "n_cases": 15,
+  "n_found": 15,
+  "missing_images": [],
+  "visual": {
+    "zero_shot": {
+      "metrics": {
+        "strategy": "zero_shot",
+        "n_cases": 15,
+        "n_inspected": 15,
+        "n_errors": 0,
+        "json_parse_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "issue_detection_rate": 0.667,
+        "false_positive_rate": 0.571,
+        "severity_accuracy": 0.556,
+        "fill_rate_accuracy": 0.867,
+        "overall_status_accuracy": 0.733,
+        "hallucination_rate": 0.036,
+        "avg_latency_seconds": 0.004
+      },
+      "per_case": [
+        {
+          "image": "004.jpg",
+          "expected_status": "ok",
+          "predicted_status": "warning",
+          "status_ok": false,
+          "expected_issue_types": [],
+          "predicted_issue_types": [
+            "empty_shelf"
+          ],
+          "expected_severity": null,
+          "predicted_severities": [
+            "medium",
+            "low",
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.9,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "005.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.98,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "006.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "011.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.96,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "024.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "medium",
+            "medium"
+          ],
+          "fill_rate": 0.78,
+          "expected_fill_rate_range": [
+            0.7,
+            0.9
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "025.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "misaligned",
+            "wrong_product"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "low",
+            "low"
+          ],
+          "fill_rate": 0.88,
+          "expected_fill_rate_range": [
+            0.5,
+            0.8
+          ],
+          "fill_in_range": false
+        },
+        {
+          "image": "107.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.9,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "108.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [],
+          "expected_severity": "low",
+          "predicted_severities": [],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "110.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "medium"
+          ],
+          "fill_rate": 0.85,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "020.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "low",
+            "low"
+          ],
+          "fill_rate": 0.92,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "039.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.82,
+          "expected_fill_rate_range": [
+            0.7,
+            0.9
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "043.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [],
+          "expected_severity": "low",
+          "predicted_severities": [],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "014.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [],
+          "expected_severity": "low",
+          "predicted_severities": [],
+          "fill_rate": 0.75,
+          "expected_fill_rate_range": [
+            0.2,
+            0.6
+          ],
+          "fill_in_range": false
+        },
+        {
+          "image": "040.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.92,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "sku_test_1771.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.7,
+            1.0
+          ],
+          "fill_in_range": true
+        }
+      ],
+      "errors": []
+    },
+    "cot_visual": {
+      "metrics": {
+        "strategy": "cot_visual",
+        "n_cases": 15,
+        "n_inspected": 15,
+        "n_errors": 0,
+        "json_parse_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "issue_detection_rate": 0.667,
+        "false_positive_rate": 0.571,
+        "severity_accuracy": 1.0,
+        "fill_rate_accuracy": 0.933,
+        "overall_status_accuracy": 0.867,
+        "hallucination_rate": 0.0,
+        "avg_latency_seconds": 0.004
+      },
+      "per_case": [
+        {
+          "image": "004.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": null,
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "005.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": null,
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.98,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "006.jpg",
+          "expected_status": "ok",
+          "predicted_status": "warning",
+          "status_ok": false,
+          "expected_issue_types": [],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": null,
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.82,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "011.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [
+            "empty_shelf"
+          ],
+          "expected_severity": null,
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "024.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "medium"
+          ],
+          "fill_rate": 0.85,
+          "expected_fill_rate_range": [
+            0.7,
+            0.9
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "025.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "low",
+            "medium"
+          ],
+          "fill_rate": 0.8,
+          "expected_fill_rate_range": [
+            0.5,
+            0.8
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "107.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.8,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "108.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.85,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "110.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "medium"
+          ],
+          "fill_rate": 0.8,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "020.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.85,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "039.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.85,
+          "expected_fill_rate_range": [
+            0.7,
+            0.9
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "043.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "014.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.75,
+          "expected_fill_rate_range": [
+            0.2,
+            0.6
+          ],
+          "fill_in_range": false
+        },
+        {
+          "image": "040.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": null,
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.92,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "sku_test_1771.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.7,
+            1.0
+          ],
+          "fill_in_range": true
+        }
+      ],
+      "errors": []
+    },
+    "few_shot": {
+      "metrics": {
+        "strategy": "few_shot",
+        "n_cases": 15,
+        "n_inspected": 15,
+        "n_errors": 0,
+        "json_parse_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "issue_detection_rate": 0.8,
+        "false_positive_rate": 0.3,
+        "severity_accuracy": 0.556,
+        "fill_rate_accuracy": 0.867,
+        "overall_status_accuracy": 0.8,
+        "hallucination_rate": 0.0,
+        "avg_latency_seconds": 0.004
+      },
+      "per_case": [
+        {
+          "image": "004.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.98,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "005.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.98,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "006.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.96,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "011.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.96,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "024.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "medium"
+          ],
+          "fill_rate": 0.82,
+          "expected_fill_rate_range": [
+            0.7,
+            0.9
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "025.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "low",
+            "medium"
+          ],
+          "fill_rate": 0.82,
+          "expected_fill_rate_range": [
+            0.5,
+            0.8
+          ],
+          "fill_in_range": false
+        },
+        {
+          "image": "107.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.92,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "108.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [],
+          "expected_severity": "low",
+          "predicted_severities": [],
+          "fill_rate": 0.98,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "110.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "misaligned"
+          ],
+          "expected_severity": "medium",
+          "predicted_severities": [
+            "low"
+          ],
+          "fill_rate": 0.9,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "020.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "low",
+            "medium"
+          ],
+          "fill_rate": 0.88,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "039.jpg",
+          "expected_status": "warning",
+          "predicted_status": "warning",
+          "status_ok": true,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [
+            "empty_shelf",
+            "misaligned"
+          ],
+          "expected_severity": "low",
+          "predicted_severities": [
+            "medium",
+            "medium",
+            "low"
+          ],
+          "fill_rate": 0.82,
+          "expected_fill_rate_range": [
+            0.7,
+            0.9
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "043.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "misaligned"
+          ],
+          "predicted_issue_types": [],
+          "expected_severity": "low",
+          "predicted_severities": [],
+          "fill_rate": 0.96,
+          "expected_fill_rate_range": [
+            0.85,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "014.jpg",
+          "expected_status": "warning",
+          "predicted_status": "ok",
+          "status_ok": false,
+          "expected_issue_types": [
+            "empty_shelf"
+          ],
+          "predicted_issue_types": [],
+          "expected_severity": "low",
+          "predicted_severities": [],
+          "fill_rate": 0.92,
+          "expected_fill_rate_range": [
+            0.2,
+            0.6
+          ],
+          "fill_in_range": false
+        },
+        {
+          "image": "040.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.92,
+          "expected_fill_rate_range": [
+            0.8,
+            1.0
+          ],
+          "fill_in_range": true
+        },
+        {
+          "image": "sku_test_1771.jpg",
+          "expected_status": "ok",
+          "predicted_status": "ok",
+          "status_ok": true,
+          "expected_issue_types": [],
+          "predicted_issue_types": [],
+          "expected_severity": null,
+          "predicted_severities": [],
+          "fill_rate": 0.95,
+          "expected_fill_rate_range": [
+            0.7,
+            1.0
+          ],
+          "fill_in_range": true
+        }
+      ],
+      "errors": []
+    }
+  },
+  "rag": {
+    "metrics": {
+      "n_queries": 5,
+      "recall_at_3": 1.0,
+      "faithfulness_avg": 2.0,
+      "answer_relevance_avg": 0.0
+    },
+    "details": [
+      {
+        "query": "Quais inspeções identificaram prateleiras com stock em falta ou espaços vazios significativos?",
+        "retrieved": [
+          "INS_DF1A8EDF7215",
+          "INS_BCD44ECAE3B7",
+          "INS_64D66616DD7B"
+        ],
+        "recall_hit": true,
+        "faithfulness_score": 2,
+        "answer_relevance_score": 0
+      },
+      {
+        "query": "Que inspeções detetaram problemas de desalinhamento de produtos nas prateleiras?",
+        "retrieved": [
+          "INS_C3CFBBA7C411",
+          "INS_34D6904132E0",
+          "INS_CC50656FCE0B"
+        ],
+        "recall_hit": true,
+        "faithfulness_score": 2,
+        "answer_relevance_score": 0
+      },
+      {
+        "query": "Houve inspeções com produtos mal posicionados ou com código de barras virado para o cliente?",
+        "retrieved": [
+          "INS_672210BCAC89",
+          "INS_9F0C0CC91BDC",
+          "INS_028F996D8FC5"
+        ],
+        "recall_hit": true,
+        "faithfulness_score": 3,
+        "answer_relevance_score": 0
+      },
+      {
+        "query": "Quais inspeções encontraram a zona em bom estado sem qualquer problema?",
+        "retrieved": [
+          "INS_B63BEDCDBFA1",
+          "INS_F44ACF437578",
+          "INS_06D36CF1C65E"
+        ],
+        "recall_hit": true,
+        "faithfulness_score": 1,
+        "answer_relevance_score": 0
+      },
+      {
+        "query": "Qual inspeção envolveu produtos de café como Noblesse ou Nescafé Gold?",
+        "retrieved": [
+          "INS_028F996D8FC5",
+          "INS_6A2BBC2B43A9",
+          "INS_9F0C0CC91BDC"
+        ],
+        "recall_hit": true,
+        "faithfulness_score": 2,
+        "answer_relevance_score": 0
+      }
+    ]
+  },
+  "rule_engine": {
+    "metrics": {
+      "n_cases": 5,
+      "rule_parse_rate": 1.0,
+      "rule_correctness": 1.0,
+      "ambiguity_detection": 1.0
+    },
+    "details": [
+      {
+        "natural_language": "Avisa-me quando a prateleira inferior tiver mais de 40% vazia.",
+        "parsed": true,
+        "fired": true,
+        "expected_fired": true,
+        "correct": true
+      },
+      {
+        "natural_language": "Avisa-me quando a prateleira inferior tiver mais de 40% vazia.",
+        "parsed": true,
+        "fired": false,
+        "expected_fired": false,
+        "correct": true
+      },
+      {
+        "natural_language": "Na zona Z_S3, notifica-me imediatamente quando houver produtos danificados.",
+        "parsed": true,
+        "fired": true,
+        "expected_fired": true,
+        "correct": true
+      },
+      {
+        "natural_language": "Avisa-me quando houver problemas.",
+        "parsed": true,
+        "ambiguity_detected": true
+      },
+      {
+        "natural_language": "Se o fill rate estiver abaixo de 60% entre as 8h e as 12h, notifica a equipa de reposição.",
+        "parsed": true,
+        "fired": true,
+        "expected_fired": true,
+        "correct": true
+      }
+    ]
+  },
+  "judge_transcript": [
+    {
+      "criterion": "Faithfulness: todas as afirmações da resposta são suportadas pelo contexto recuperado?",
+      "result": {
+        "score": 2,
+        "justification": "O output inventa identificadores de inspeção (IDs) que não constam no material de referência fornecido. Embora descreva corretamente os problemas de stock, a atribuição de códigos arbitrários viola o critério de fidelidade aos dados.",
+        "detected_problems": [
+          "IDs de inspeção inventados",
+          "Informação não suportada pelo contexto"
+        ]
+      }
+    },
+    {
+      "criterion": "Answer Relevance: a resposta responde directamente à pergunta?",
+      "result": {
+        "score": 0,
+        "justification": "O material de referência fornecido consiste apenas na pergunta, não contendo dados, IDs de inspeção ou factos para validar a resposta. O output apresenta informações específicas que não podem ser verificadas ou rastreadas, configurando dados inventados.",
+        "detected_problems": [
+          "Informação não suportada pelo material de referência",
+          "IDs de inspeção e datas possivelmente inventados",
+          "Ausência de base factual para validação"
+        ]
+      }
+    },
+    {
+      "criterion": "Faithfulness: todas as afirmações da resposta são suportadas pelo contexto recuperado?",
+      "result": {
+        "score": 2,
+        "justification": "O output inventa identificadores de inspeção (IDs) que não constam no material de referência fornecido. Embora as descrições dos problemas sejam precisas, a inclusão de dados fictícios viola o critério de fidelidade ao contexto.",
+        "detected_problems": [
+          "Invenção de IDs de inspeção (INS_C3CFBBA7C411, INS_34D6904132E0, INS_CC50656FCE0B)",
+          "Informação não suportada pelo material de referência"
+        ]
+      }
+    },
+    {
+      "criterion": "Answer Relevance: a resposta responde directamente à pergunta?",
+      "result": {
+        "score": 0,
+        "justification": "O material de referência fornecido consiste apenas na pergunta, não contendo dados ou relatórios de inspeção que sustentem as informações detalhadas apresentadas no output. O sistema inventou IDs de inspeção, datas e descrições de problemas que não existem no contexto fornecido.",
+        "detected_problems": [
+          "Informação inventada (IDs e datas)",
+          "Alucinação de dados não presentes no material de referência",
+          "Falta de base factual para a resposta"
+        ]
+      }
+    },
+    {
+      "criterion": "Faithfulness: todas as afirmações da resposta são suportadas pelo contexto recuperado?",
+      "result": {
+        "score": 3,
+        "justification": "O sistema inventou identificadores de inspeção (IDs) que não constam no material de referência fornecido. Embora as descrições dos problemas estejam alinhadas com os dados, a inclusão de informação fictícia compromete a fidelidade do output.",
+        "detected_problems": [
+          "IDs de inspeção inventados (INS_672210BCAC89, INS_9F0C0CC91BDC, INS_028F996D8FC5)",
+          "Informação não suportada pelo material de referência"
+        ]
+      }
+    },
+    {
+      "criterion": "Answer Relevance: a resposta responde directamente à pergunta?",
+      "result": {
+        "score": 0,
+        "justification": "O output inventa dados factuais, incluindo IDs de inspeção e datas futuras (2026), que não constam no material de referência fornecido. A resposta baseia-se inteiramente em informações alucinadas, falhando completamente o critério de relevância e veracidade.",
+        "detected_problems": [
+          "Informação inventada (IDs de inspeção)",
+          "Datas futuras inexistentes no material de referência",
+          "Alucinação de ocorrências não documentadas"
+        ]
+      }
+    },
+    {
+      "criterion": "Faithfulness: todas as afirmações da resposta são suportadas pelo contexto recuperado?",
+      "result": {
+        "score": 1,
+        "justification": "O output inventa identificadores de inspeção (IDs) que não constam no material de referência. A resposta baseia-se em dados fictícios para validar a zona Z_EVAL, falhando no critério de fidelidade aos dados fornecidos.",
+        "detected_problems": [
+          "IDs de inspeção inventados",
+          "Informação não suportada pelo material de referência"
+        ]
+      }
+    },
+    {
+      "criterion": "Answer Relevance: a resposta responde directamente à pergunta?",
+      "result": {
+        "score": 0,
+        "justification": "O material de referência fornecido é apenas a pergunta e não contém os dados necessários para validar as inspeções mencionadas. Como não há base factual para verificar a veracidade dos IDs e datas apresentados, a resposta é considerada uma alucinação.",
+        "detected_problems": [
+          "Ausência de material de referência para validação",
+          "Informação não verificável (IDs e datas)"
+        ]
+      }
+    },
+    {
+      "criterion": "Faithfulness: todas as afirmações da resposta são suportadas pelo contexto recuperado?",
+      "result": {
+        "score": 2,
+        "justification": "O output inventa identificadores de inspeção (IDs) que não constam no material de referência fornecido. Embora a descrição do problema esteja correta, a atribuição de códigos inexistentes viola o critério de fidelidade aos dados.",
+        "detected_problems": [
+          "IDs de inspeção inventados",
+          "Informação não suportada pelo contexto"
+        ]
+      }
+    },
+    {
+      "criterion": "Answer Relevance: a resposta responde directamente à pergunta?",
+      "result": {
+        "score": 0,
+        "justification": "O material de referência fornecido consiste apenas na pergunta, não contendo dados ou registos de inspeções para validar a resposta. O sistema inventou IDs de inspeção, datas e detalhes de problemas que não possuem suporte factual no contexto fornecido.",
+        "detected_problems": [
+          "Informação inventada (IDs e datas)",
+          "Alucinação de detalhes de inspeção",
+          "Ausência de base factual no material de referência"
+        ]
+      }
+    }
+  ],
+  "rag_chunking": {
+    "inspection_summary_recall_at_3": 0.833,
+    "issue_chunks_recall_at_3": 0.833
+  }
+}

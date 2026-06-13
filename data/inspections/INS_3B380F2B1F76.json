@@ -1,0 +1,30 @@
+{
+  "inspection_id": "INS_3B380F2B1F76",
+  "timestamp": "2026-06-13T00:03:02Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\dirty_disorganized\\043.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "segunda prateleira a contar de cima, lado direito",
+      "severity": "low",
+      "description": "embalagens de batatas fritas/snacks estão ligeiramente desorganizadas e inclinadas para fora da prateleira.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.1
+    }
+  ],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "cereais",
+    "granola",
+    "aveia",
+    "snacks",
+    "muesli"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização excelente com um fill rate muito elevado, cobrindo diversas categorias de cereais e granolas. A análise por regiões confirmou que quase todos os produtos estão corretamente alinhados e com etiquetas visíveis. Identificou-se apenas uma ligeira desorganização nas embalagens de snacks no lado direito da segunda prateleira, o que não compromete a experiência de compra. O estado geral é classificado como 'ok' devido à alta disponibilidade de stock e organização visual satisfatória.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

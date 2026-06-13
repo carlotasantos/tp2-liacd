@@ -1,0 +1,35 @@
+{
+  "inspection_id": "INS_10AE35543B22",
+  "timestamp": "2026-06-13T00:03:13Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\dirty_disorganized\\020.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "prateleira inferior, lado esquerdo",
+      "severity": "low",
+      "description": "Caixas de cereais (Nilla e Peanut Butter) tombadas e desalinhadas em relação ao resto da prateleira.",
+      "confidence": 0.9,
+      "affected_area_pct": 0.05
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "empty_shelf",
+      "location": "prateleira inferior, centro",
+      "severity": "medium",
+      "description": "Espaço vazio entre as caixas de Cocoa Krispies e Wheaties, indicando rutura de stock pontual.",
+      "confidence": 0.85,
+      "affected_area_pct": 0.08
+    }
+  ],
+  "shelf_fill_rate": 0.88,
+  "products_detected": [
+    "cereais"
+  ],
+  "model_reasoning": "A prateleira apresenta um nível de stock global muito bom, mas com dois problemas visíveis na prateleira inferior: produtos tombados à esquerda e uma lacuna de stock no centro. O estado é warning devido a estes problemas de organização e rutura pontual.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

@@ -1,0 +1,29 @@
+{
+  "inspection_id": "INS_34D6904132E0",
+  "timestamp": "2026-06-13T00:03:11Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\planogram_violation\\107.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "prateleira inferior, lado direito",
+      "severity": "low",
+      "description": "Dois frascos de pimenta encontram-se deitados (tombados) sobre os restantes produtos.",
+      "confidence": 0.9,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.92,
+  "products_detected": [
+    "especiarias",
+    "pimenta",
+    "noz-moscada",
+    "cravinho"
+  ],
+  "model_reasoning": "A prateleira apresenta um nível de stock elevado e organizado, com etiquetas de preço visíveis e corretas. O único problema identificado é a presença de dois frascos tombados na prateleira inferior, o que justifica o estado 'warning' de baixa severidade.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

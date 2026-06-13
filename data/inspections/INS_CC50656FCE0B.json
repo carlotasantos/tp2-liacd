@@ -1,0 +1,29 @@
+{
+  "inspection_id": "INS_CC50656FCE0B",
+  "timestamp": "2026-06-13T00:02:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\004.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "quarta prateleira a contar de cima, zona central",
+      "severity": "low",
+      "description": "Uma coluna de embalagens de gomas apresenta um ligeiro desalinhamento vertical em relação às colunas adjacentes.",
+      "confidence": 0.7,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "frutos secos",
+    "snacks salgados",
+    "gomas",
+    "fruta desidratada"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização excelente com um fill rate muito elevado, próximo da ocupação total. Identifiquei apenas um ligeiro desalinhamento estético numa das colunas de gomas na quarta prateleira, que não compromete a disponibilidade do produto. A classificação global é 'ok' devido à elevada densidade de stock e organização visual consistente em todas as secções.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

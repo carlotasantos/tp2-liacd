@@ -1,0 +1,17 @@
+{
+  "inspection_id": "INS_4CE9F99E037D",
+  "timestamp": "2026-06-13T00:03:16Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\sku_test_1771.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "bebidas",
+    "refrigerantes"
+  ],
+  "model_reasoning": "A prateleira apresenta um nível de preenchimento elevado e consistente em todas as secções visíveis. Não foram detetadas ruturas de stock, produtos desalinhados ou embalagens danificadas que justifiquem uma intervenção. O estado geral é considerado ok.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

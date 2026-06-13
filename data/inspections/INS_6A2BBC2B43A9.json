@@ -1,0 +1,27 @@
+{
+  "inspection_id": "INS_6A2BBC2B43A9",
+  "timestamp": "2026-06-13T00:02:04Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\planogram_violation\\110.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "prateleira central, lado esquerdo",
+      "severity": "medium",
+      "description": "Um frasco de café Noblesse está colocado deitado sobre os outros produtos, em vez de estar alinhado verticalmente.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.15
+    }
+  ],
+  "shelf_fill_rate": 0.85,
+  "products_detected": [
+    "café solúvel Noblesse",
+    "café solúvel Nescafé Gold"
+  ],
+  "model_reasoning": "A prateleira apresenta uma boa ocupação de stock, com os produtos Nescafé Gold corretamente alinhados. No entanto, observa-se um frasco de café Noblesse posicionado incorretamente deitado sobre os restantes, o que compromete a organização visual e o acesso ao produto.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

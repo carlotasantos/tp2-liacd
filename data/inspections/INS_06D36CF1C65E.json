@@ -1,0 +1,17 @@
+{
+  "inspection_id": "INS_06D36CF1C65E",
+  "timestamp": "2026-06-13T00:03:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\sku_test_1771.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "bebidas gaseosas",
+    "refrigerantes"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização consistente com o preenchimento quase total de produtos de bebidas gaseosas. Não foram identificadas anomalias significativas como prateleiras vazias ou produtos desalinhados que comprometessem a experiência de compra. O estado geral é classificado como 'ok' devido ao elevado nível de stock e organização visual adequada.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

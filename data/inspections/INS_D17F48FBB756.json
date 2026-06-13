@@ -1,0 +1,17 @@
+{
+  "inspection_id": "INS_D17F48FBB756",
+  "timestamp": "2026-06-13T00:02:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\014.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.75,
+  "products_detected": [
+    "café em grão",
+    "acessórios de café (chemex)"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização limpa e os produtos estão devidamente alinhados e visíveis. Não foram detetadas ruturas de stock críticas ou produtos danificados, mantendo uma estética consistente e organizada.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

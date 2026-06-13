@@ -1,0 +1,30 @@
+[
+  {
+    "natural_language": "Avisa-me quando a prateleira inferior estiver mais de 40% vazia",
+    "description": "Notificar quando a prateleira inferior apresentar uma taxa de preenchimento inferior a 60%.",
+    "conditions": {
+      "zone_filter": [],
+      "time_filter": null,
+      "issue_types": ["empty_shelf"],
+      "severity_threshold": null,
+      "fill_rate_threshold": 0.6,
+      "location_filter": "bottom"
+    },
+    "action": {
+      "alert_level": "warning",
+      "notification_message": "Prateleira inferior com taxa de preenchimento baixa: {fill_rate}%"
+    },
+    "validation": {
+      "is_valid": true,
+      "ambiguities": [],
+      "assumptions": [
+        "A regra refere-se a 'prateleira inferior' como um filtro de localização específico.",
+        "A expressão 'mais de 40% vazia' foi interpretada como uma taxa de preenchimento inferior a 60% (100% - 40% = 60%).",
+        "O nível de alerta padrão para esta condição é 'warning'.",
+        "A mensagem de notificação incluirá a taxa de preenchimento atual."
+      ]
+    },
+    "rule_id": "RULE_001",
+    "created_at": "2026-06-12T01:28:27Z"
+  }
+]

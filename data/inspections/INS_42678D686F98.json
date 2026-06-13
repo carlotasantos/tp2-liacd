@@ -1,0 +1,37 @@
+{
+  "inspection_id": "INS_42678D686F98",
+  "timestamp": "2026-06-13T00:02:55Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\planogram_violation\\108.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "prateleira superior, lado direito",
+      "severity": "medium",
+      "description": "Espaço vazio significativo na prateleira superior, sugerindo falta de stock de um produto específico.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.15
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "misaligned",
+      "location": "prateleira intermédia, lado esquerdo",
+      "severity": "low",
+      "description": "Garrafas de vinagre Ponti desalinhadas em relação à frente da prateleira.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.1
+    }
+  ],
+  "shelf_fill_rate": 0.85,
+  "products_detected": [
+    "vinagre balsâmico",
+    "vinagre de vinho",
+    "vinagre de ervas"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização geral boa, com a maioria dos produtos bem expostos. Identifiquei um espaço vazio na prateleira superior que requer reposição e um ligeiro desalinhamento nas garrafas da prateleira intermédia. O fill rate global é satisfatório, mas a falha de stock pontual justifica o estado de warning.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

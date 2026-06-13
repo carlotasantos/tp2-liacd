@@ -1,0 +1,20 @@
+{
+  "inspection_id": "INS_B7504DAFA2A8",
+  "timestamp": "2026-06-13T00:01:57Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\empty_shelf\\011.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.96,
+  "products_detected": [
+    "bolachas",
+    "biscoitos",
+    "snacks",
+    "cones de gelado",
+    "produtos biológicos"
+  ],
+  "model_reasoning": "A prateleira encontra-se totalmente abastecida e organizada, com produtos como bolachas e snacks devidamente alinhados por marca e categoria. Não se observam falhas de stock visíveis, produtos danificados ou etiquetas de preço em falta. O estado geral é excelente, apresentando uma taxa de ocupação muito elevada.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

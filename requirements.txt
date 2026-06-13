@@ -1,0 +1,13 @@
+# Retail Vision Intelligence System - TP2 LIACD
+# Multimodal LLM via Google AI Studio
+google-genai>=1.0.0
+
+# RAG: vector store + multilingual embeddings (local, free, supports Portuguese)
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# Image handling for multimodal calls
+Pillow>=10.0.0
+
+# Environment variables (.env) - never commit the API key
+python-dotenv>=1.0.0

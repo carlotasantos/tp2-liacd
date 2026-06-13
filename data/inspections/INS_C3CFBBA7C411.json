@@ -1,0 +1,30 @@
+{
+  "inspection_id": "INS_C3CFBBA7C411",
+  "timestamp": "2026-06-13T00:03:06Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\040.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "segunda prateleira a contar de cima, lado esquerdo",
+      "severity": "low",
+      "description": "alguns sacos de produto encontram-se ligeiramente tombados ou desalinhados em relação à frente da prateleira",
+      "confidence": 0.7,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.92,
+  "products_detected": [
+    "produtos alimentares a granel",
+    "massas",
+    "cereais",
+    "frutos secos",
+    "produtos de mercearia orgânica"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização visualmente densa e bem preenchida, com um fill rate estimado superior a 90%. A análise por regiões não revelou prateleiras vazias ou produtos incorretos, apenas pequenos desalinhamentos estéticos em alguns sacos na zona superior esquerda. O estado geral é classificado como 'ok', dado que a integridade do stock e a apresentação estão em conformidade com o padrão esperado para este tipo de exposição.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

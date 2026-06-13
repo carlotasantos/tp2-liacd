@@ -1,0 +1,95 @@
+{
+  "cases": [
+    {
+      "natural_language": "Avisa-me quando a prateleira inferior tiver mais de 40% vazia.",
+      "expected_ambiguous": false,
+      "test_inspection": {
+        "inspection_id": "INS_RULE_EVAL_001",
+        "timestamp": "2026-06-12T10:00:00Z",
+        "zone_id": "Z_S1",
+        "overall_status": "warning",
+        "issues": [
+          {
+            "type": "empty_shelf",
+            "location": "prateleira inferior, lado esquerdo",
+            "severity": "medium",
+            "description": "Grande espaço vazio na prateleira inferior.",
+            "confidence": 0.92,
+            "affected_area_pct": 0.45
+          }
+        ],
+        "shelf_fill_rate": 0.55,
+        "products_detected": ["cereais", "bolachas"],
+        "model_reasoning": "Prateleira inferior com mais de 40% de espaço vazio."
+      },
+      "expected_fired": true
+    },
+    {
+      "natural_language": "Avisa-me quando a prateleira inferior tiver mais de 40% vazia.",
+      "expected_ambiguous": false,
+      "test_inspection": {
+        "inspection_id": "INS_RULE_EVAL_002",
+        "timestamp": "2026-06-12T11:00:00Z",
+        "zone_id": "Z_S2",
+        "overall_status": "ok",
+        "issues": [],
+        "shelf_fill_rate": 0.88,
+        "products_detected": ["bebidas", "sumos"],
+        "model_reasoning": "Prateleira bem reposta, sem problemas detetados."
+      },
+      "expected_fired": false
+    },
+    {
+      "natural_language": "Na zona Z_S3, notifica-me imediatamente quando houver produtos danificados.",
+      "expected_ambiguous": false,
+      "test_inspection": {
+        "inspection_id": "INS_RULE_EVAL_003",
+        "timestamp": "2026-06-12T14:30:00Z",
+        "zone_id": "Z_S3",
+        "overall_status": "critical",
+        "issues": [
+          {
+            "type": "damaged",
+            "location": "prateleira central, lado direito",
+            "severity": "high",
+            "description": "Embalagens de produtos amassadas e abertas na prateleira central.",
+            "confidence": 0.88,
+            "affected_area_pct": 0.20
+          }
+        ],
+        "shelf_fill_rate": 0.75,
+        "products_detected": ["conservas", "molhos"],
+        "model_reasoning": "Produtos danificados detetados na prateleira central da zona Z_S3."
+      },
+      "expected_fired": true
+    },
+    {
+      "natural_language": "Avisa-me quando houver problemas.",
+      "expected_ambiguous": true
+    },
+    {
+      "natural_language": "Se o fill rate estiver abaixo de 60% entre as 8h e as 12h, notifica a equipa de reposição.",
+      "expected_ambiguous": false,
+      "test_inspection": {
+        "inspection_id": "INS_RULE_EVAL_005",
+        "timestamp": "2026-06-12T09:00:00Z",
+        "zone_id": "Z_S4",
+        "overall_status": "warning",
+        "issues": [
+          {
+            "type": "empty_shelf",
+            "location": "prateleira superior",
+            "severity": "medium",
+            "description": "Vários espaços vazios na prateleira superior.",
+            "confidence": 0.90,
+            "affected_area_pct": 0.42
+          }
+        ],
+        "shelf_fill_rate": 0.50,
+        "products_detected": ["snacks", "frutos secos"],
+        "model_reasoning": "Fill rate abaixo de 60% durante a manhã."
+      },
+      "expected_fired": true
+    }
+  ]
+}

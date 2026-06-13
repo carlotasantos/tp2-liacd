@@ -1,0 +1,30 @@
+{
+  "inspection_id": "INS_2580B56180FF",
+  "timestamp": "2026-06-13T00:02:15Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\empty_shelf\\024.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "Fundo, centro-direito",
+      "severity": "medium",
+      "description": "Espaço vazio significativo na prateleira do fundo, à direita da caixa de Multi-Grain Cheerios.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.15
+    }
+  ],
+  "shelf_fill_rate": 0.85,
+  "products_detected": [
+    "Cereais de pequeno-almoço",
+    "Chex",
+    "Cheerios",
+    "Life",
+    "Wheat Chex"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização geral boa, com a maioria dos produtos alinhados e bem expostos. Identifiquei uma anomalia de 'empty_shelf' na região do fundo centro-direito, onde falta stock de produtos. O fill rate global é satisfatório, mas a falha de stock justifica um estado de 'warning' para reposição.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

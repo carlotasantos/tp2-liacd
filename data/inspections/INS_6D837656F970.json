@@ -1,0 +1,26 @@
+{
+  "inspection_id": "INS_6D837656F970",
+  "timestamp": "2026-06-13T00:02:03Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\planogram_violation\\107.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "prateleira inferior, lado direito",
+      "severity": "low",
+      "description": "Dois frascos de pimenta preta estão deitados horizontalmente em vez de estarem verticais como os restantes.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.15
+    }
+  ],
+  "shelf_fill_rate": 0.9,
+  "products_detected": [
+    "especiarias (noz-moscada, cravinho, pimenta preta)"
+  ],
+  "model_reasoning": "A prateleira apresenta um nível de stock elevado e organizado na maioria das secções. Identifiquei apenas dois frascos de pimenta preta na prateleira inferior que se encontram tombados, o que constitui uma falha de alinhamento menor.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

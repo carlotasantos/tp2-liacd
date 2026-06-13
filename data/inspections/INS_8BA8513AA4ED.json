@@ -1,0 +1,57 @@
+{
+  "inspection_id": "INS_8BA8513AA4ED",
+  "timestamp": "2026-06-13T00:01:51Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\004.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "terceira prateleira, lado esquerdo",
+      "severity": "medium",
+      "description": "Espaço vazio onde deveriam estar empilhados aproximadamente 3-4 recipientes de produto.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.06
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "empty_shelf",
+      "location": "terceira prateleira, lado direito",
+      "severity": "low",
+      "description": "Espaço vazio onde deveriam estar empilhados aproximadamente 2-3 recipientes de produto.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.03
+    },
+    {
+      "issue_id": "ISS_003",
+      "type": "empty_shelf",
+      "location": "quarta prateleira, lado esquerdo",
+      "severity": "medium",
+      "description": "Grande espaço vazio onde deveriam estar empilhados aproximadamente 3-4 recipientes de produto.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.1
+    },
+    {
+      "issue_id": "ISS_004",
+      "type": "empty_shelf",
+      "location": "quarta prateleira, lado direito",
+      "severity": "low",
+      "description": "Espaço vazio onde deveriam estar empilhados aproximadamente 1-2 recipientes de produto.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.03
+    }
+  ],
+  "shelf_fill_rate": 0.9,
+  "products_detected": [
+    "Frutos secos",
+    "Sementes",
+    "Doces",
+    "Snacks",
+    "Misturas"
+  ],
+  "model_reasoning": "As prateleiras estão geralmente bem organizadas com uma vasta gama de produtos em recipientes transparentes. No entanto, existem vários espaços vazios notáveis na terceira e quarta prateleiras a partir do topo, indicando a necessidade de reabastecimento. A maioria dos produtos está bem empilhada.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

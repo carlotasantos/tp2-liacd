@@ -1,0 +1,28 @@
+{
+  "inspection_id": "INS_9F0C0CC91BDC",
+  "timestamp": "2026-06-13T00:03:12Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\planogram_violation\\110.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "prateleira, lado esquerdo",
+      "severity": "low",
+      "description": "Frasco de café Noblesse posicionado horizontalmente sobre os outros produtos, obstruindo a visão da prateleira traseira.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.08
+    }
+  ],
+  "shelf_fill_rate": 0.9,
+  "products_detected": [
+    "café solúvel",
+    "Nescafé",
+    "Noblesse"
+  ],
+  "model_reasoning": "A prateleira está bem preenchida e organizada, com exceção de um frasco de café Noblesse que se encontra deitado (tombado) sobre os restantes produtos, criando uma desorganização visual. O fill rate é elevado, mas a anomalia de posicionamento justifica o estado warning.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

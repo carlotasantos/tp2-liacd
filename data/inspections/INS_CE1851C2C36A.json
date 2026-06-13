@@ -1,0 +1,39 @@
+{
+  "inspection_id": "INS_CE1851C2C36A",
+  "timestamp": "2026-06-13T00:02:12Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\006.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "fundo, centro",
+      "severity": "medium",
+      "description": "Espaço vazio significativo na prateleira do fundo, centro, onde deveriam estar produtos de sumo/bebidas.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.15
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "misaligned",
+      "location": "fundo, direito",
+      "severity": "low",
+      "description": "Produtos de soja/leite vegetal desalinhados e com organização irregular na extremidade direita.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.1
+    }
+  ],
+  "shelf_fill_rate": 0.82,
+  "products_detected": [
+    "sumos de vegetais",
+    "bebidas de café",
+    "leite de soja",
+    "bebidas de fruta",
+    "café em embalagem"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização geral boa, com categorias de bebidas bem definidas e preenchimento satisfatório na maioria das zonas. Identifiquei uma falha de stock (empty_shelf) na zona central da prateleira do fundo e um ligeiro desalinhamento na zona direita da mesma prateleira. Devido a estas lacunas, o fill rate global situa-se ligeiramente abaixo do ideal, justificando a classificação de 'warning'.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

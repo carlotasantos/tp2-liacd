@@ -1,0 +1,37 @@
+{
+  "inspection_id": "INS_4D61924E0F68",
+  "timestamp": "2026-06-13T00:03:01Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\dirty_disorganized\\039.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "prateleira do meio, lado esquerdo",
+      "severity": "medium",
+      "description": "Espaço vazio significativo onde deveriam estar produtos em copo.",
+      "confidence": 0.9,
+      "affected_area_pct": 0.15
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "misaligned",
+      "location": "prateleira inferior, lado esquerdo",
+      "severity": "low",
+      "description": "Produtos em copo desalinhados e com falta de organização frontal.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.1
+    }
+  ],
+  "shelf_fill_rate": 0.85,
+  "products_detected": [
+    "noodles em copo",
+    "snacks em embalagem flexível",
+    "produtos alimentares processados"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização geral boa, com a maioria dos produtos bem dispostos e categorias claramente definidas. Identifiquei uma falha de stock (empty_shelf) na zona central esquerda e alguns produtos desalinhados na base, o que justifica o estado de 'warning'. O fill rate global é satisfatório, mas a necessidade de reposição pontual e organização impede a classificação 'ok'.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

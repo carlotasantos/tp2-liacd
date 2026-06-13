@@ -1,0 +1,18 @@
+{
+  "inspection_id": "INS_AE4304FE0C41",
+  "timestamp": "2026-06-13T00:03:12Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\planogram_violation\\108.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.98,
+  "products_detected": [
+    "vinagre balsâmico",
+    "vinagre de vinho",
+    "azeites e condimentos"
+  ],
+  "model_reasoning": "Prateleira bem organizada e totalmente reposta. Todos os produtos estão alinhados, as etiquetas de preço estão presentes e legíveis, e não se observam ruturas de stock ou embalagens danificadas. O estado geral é excelente.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

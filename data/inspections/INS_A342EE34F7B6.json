@@ -1,0 +1,37 @@
+{
+  "inspection_id": "INS_A342EE34F7B6",
+  "timestamp": "2026-06-13T00:02:07Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\dirty_disorganized\\039.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "terceira prateleira a contar de cima, lado esquerdo",
+      "severity": "medium",
+      "description": "Espaço vazio na prateleira onde deveriam estar produtos, indicando rutura de stock.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.05
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "misaligned",
+      "location": "quarta prateleira a contar de cima, centro",
+      "severity": "low",
+      "description": "Produtos empilhados de forma irregular ou desalinhada em relação ao resto da prateleira.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.82,
+  "products_detected": [
+    "noodles instantâneos em copo",
+    "snacks embalados",
+    "produtos alimentares secos"
+  ],
+  "model_reasoning": "A prateleira apresenta um nível de stock globalmente satisfatório, mas com uma rutura visível na terceira prateleira e alguns produtos desalinhados na quarta. O preenchimento geral é elevado, mas estas pequenas falhas justificam um estado de aviso para reposição e organização.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

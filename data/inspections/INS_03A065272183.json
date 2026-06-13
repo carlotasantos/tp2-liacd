@@ -1,0 +1,20 @@
+{
+  "inspection_id": "INS_03A065272183",
+  "timestamp": "2026-06-13T00:01:57Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\006.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "sumos de fruta",
+    "café pronto a beber",
+    "bebidas de soja",
+    "chás",
+    "smoothies"
+  ],
+  "model_reasoning": "As prateleiras encontram-se extremamente bem organizadas e totalmente repostas, com uma frente de prateleira praticamente completa em todos os níveis. Todos os produtos estão devidamente alinhados e as etiquetas de preço correspondentes estão visíveis e organizadas. Não se observam quaisquer anomalias, produtos danificados ou falhas de stock visíveis.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

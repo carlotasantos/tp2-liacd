@@ -1,0 +1,17 @@
+{
+  "inspection_id": "INS_01CD37DB7AB4",
+  "timestamp": "2026-06-13T00:02:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\sku_test_1771.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "bebidas gaseosas",
+    "refrigerantes"
+  ],
+  "model_reasoning": "A imagem apresenta uma prateleira de bebidas bem abastecida e organizada, apesar do desfoque de movimento. Não são visíveis falhas de stock, produtos danificados ou etiquetas em falta que justifiquem uma intervenção.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

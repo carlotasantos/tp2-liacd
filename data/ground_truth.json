@@ -1,0 +1,139 @@
+{
+  "items": [
+    {
+      "image_path": "data/images/normal/004.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "ok",
+      "expected_issue_types": [],
+      "expected_severity": null,
+      "expected_fill_rate_range": [0.85, 1.0],
+      "notes": "Expositor de granel com centenas de caixas plásticas transparentes organizadas em múltiplas filas e prateleiras. Cada caixa contém um tipo diferente de snack ou fruto seco: amendoins, nozes, frutos tropicais desidratados (laranja, amarelo), gomas coloridas (vermelho, verde), chocolate e cereais. As cores são vivas e variadas. Todas as posições estão preenchidas e o alinhamento é uniforme de topo a fundo."
+    },
+    {
+      "image_path": "data/images/normal/005.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "ok",
+      "expected_issue_types": [],
+      "expected_severity": null,
+      "expected_fill_rate_range": [0.85, 1.0],
+      "notes": "Parede de conservas de peixe da marca Calvo e Sardinas com quatro prateleiras completamente cheias. As latas estão todas voltadas para a frente, com os rótulos coloridos (verde, vermelho, azul escuro) bem visíveis e alinhados em fila. As etiquetas de preço brancas estão fixas na frente de cada prateleira. Não há espaços vazios nem produtos fora do lugar."
+    },
+    {
+      "image_path": "data/images/normal/006.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "ok",
+      "expected_issue_types": [],
+      "expected_severity": null,
+      "expected_fill_rate_range": [0.80, 1.0],
+      "notes": "Prateleira de bebidas com quatro prateleiras iluminadas. No topo há copos Starbucks verdes e caixinhas de sumo variadas. Na segunda prateleira estão sumos naturais coloridos incluindo Acai (roxo) e Kagome (vermelho). Na terceira há caixas maiores de sumo de frutas. Na prateleira do fundo estão bebidas de soja e chá verde. As etiquetas de preço em laranja estão visíveis em todos os níveis e todos os espaços estão preenchidos."
+    },
+    {
+      "image_path": "data/images/empty_shelf/011.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "ok",
+      "expected_issue_types": [],
+      "expected_severity": null,
+      "expected_fill_rate_range": [0.80, 1.0],
+      "notes": "Corredor amplo de bolachas e snacks embalados com cinco prateleiras. As marcas visíveis incluem Honey Bunches of Oats, KIX, Fiber One, Cinnamon Toast Crunch, Lucky Charms, Cheerios, Oreo e Wheaties.A primeira prateleira tem artigos em falta no centro da imagem,na segunda prateleira há alguns espaços vazios também no centro."
+    },
+    {
+      "image_path": "data/images/empty_shelf/024.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["empty_shelf"],
+      "expected_severity": "medium",
+      "expected_fill_rate_range": [0.70, 0.90],
+      "notes": "Corredor de cereais americanos com caixas das marcas Chex, Cheerios, Crispix, Wheaties e Life. Na terceira prateleira a contar de cima, o lado direito tem um espaço vazio bem visível onde faltam produtos — a prateleira está exposta (cinzento escuro). No canto inferior direito há também espaçamento entre as caixas de Life e Cheerios. As duas prateleiras superiores (Chex, Crispix, Wheaties) e a prateleira inferior esquerda estão bem cheias."
+    },
+    {
+      "image_path": "data/images/empty_shelf/025.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["empty_shelf"],
+      "expected_severity": "medium",
+      "expected_fill_rate_range": [0.50, 0.80],
+      "notes": "Prateleiras de refrigerantes num supermercado. No topo há garrafas grandes de Coca-Cola 2L bem alinhadas. A segunda prateleira tem embalagens de mini 7-Up verdes no lado esquerdo e um espaço vazio considerável no lado direito com apenas alguns produtos afastados. A terceira prateleira mostra Coca-Cola, Sprite e Aquafina com lacunas visíveis ao centro. A prateleira do fundo tem embalagens de Coca-Cola com espaços dispersos."
+    },
+    {
+      "image_path": "data/images/planogram_violation/107.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["misaligned"],
+      "expected_severity": "low",
+      "expected_fill_rate_range": [0.80, 1.0],
+      "notes": "Prateleira de especiarias do supermercado Migros. Na prateleira superior há frascos de noz-moscada e cravo-da-índia com tampas amarelas douradas — a maioria dos frascos está virada de forma a mostrar o código de barras traseiro em vez do rótulo ilustrado com a especiaria. Na prateleira inferior há frascos de pimenta preta Bio com tampas brancas e frascos escuros menores, também com a lateral ou traseira virada para o cliente em vez da frente do produto.Existe artigos sobrepostos e falta de etiquetas de preço na prateleira inferior"
+    },
+    {
+      "image_path": "data/images/planogram_violation/108.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["misaligned"],
+      "expected_severity": "low",
+      "expected_fill_rate_range": [0.80, 1.0],
+      "notes": "Prateleira de vinagres e molhos. No topo há garrafas elegantes e escuras de Aceto Balsamico di Modena. Na prateleira central estão garrafas pretas de Ponti Aceto Balsamico — algumas estão viradas de lado ou em ângulo, com espaçamento desigual entre elas e sem alinhamento uniforme. A prateleira inferior tem garrafas amarelas de Ponti DolceAgro Bio bem alinhadas. O problema de desalinhamento concentra-se na prateleira central. Na prateleira superior e inferior falta de etiquetas de preço visíveis."
+    },
+    {
+      "image_path": "data/images/planogram_violation/110.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["misaligned"],
+      "expected_severity": "medium",
+      "expected_fill_rate_range": [0.80, 1.0],
+      "notes": "Close-up de uma prateleira de café instantâneo. À esquerda dois frascos de Noblesse Decaffeinato com tampa dourada e rótulo azul — o frasco da fila de trás está tombado de lado, com a tampa dourada redonda visível lateralmente em vez de o frasco estar em pé. À direita dois frascos grandes de Nescafé Gold De Luxe com tampas douradas e rótulo preto estão em pé normalmente. A etiqueta de preço 7.90 é visível no topo da prateleira para uma só marca."
+    },
+    {
+      "image_path": "data/images/dirty_disorganized/020.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["misaligned"],
+      "expected_severity": "low",
+      "expected_fill_rate_range": [0.85, 1.0],
+      "notes": "Corredor de cereais americanos com cinco prateleiras cheias. As marcas visíveis incluem Honey Bunches of Oats, Lucky Charms, Trix, Cheerios, Total, Oreo O's, Wheaties e Rice Krispies. A maioria das caixas está em pé e organizada, mas nas prateleiras inferiores algumas caixas estão inclinadas ou ligeiramente deitadas em vez de estar direitas. Há um espaço pequeno no centro-direita da prateleira do meio que não chega a ser uma falha de stock significativa.Na segunda prateleira de baixo estão artigos lateralmente colocados e desalinhados."
+    },
+    {
+      "image_path": "data/images/dirty_disorganized/039.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["empty_shelf"],
+      "expected_severity": "low",
+      "expected_fill_rate_range": [0.70, 0.90],
+      "notes": "Prateleira de produtos instantâneos asiáticos — noodles, ramen e snacks em copo, com a marca BIG bem visível. A prateleira tem cinco níveis e, ao longo de toda a largura, há múltiplos espaços dispersos onde faltam produtos: não é uma zona completamente vazia mas sim lacunas espalhadas em diferentes posições nas filas do meio e do fundo. Os espaços dão à prateleira um aspecto irregular e pouco reposto.Na primeira prateleira de cima existe artigos caídos"
+    },
+    {
+      "image_path": "data/images/dirty_disorganized/043.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["misaligned"],
+      "expected_severity": "low",
+      "expected_fill_rate_range": [0.85, 1.0],
+      "notes": "Prateleira de cereais e granola fotografada com pouca iluminação. No topo há sacos de granola (Lovemore, Lily's e outras marcas) — vários sacos estão inclinados, tombados ou apoiados uns nos outros em vez de estar em pé. Na segunda prateleira há sacos Fábians Organic deitados de lado sobre a superfície. As prateleiras mais abaixo têm caixas Weetabix, Alpen, Rice Krispies e Coco Pops razoavelmente organizadas mas com espaços visíveis entre produtos."
+    },
+    {
+      "image_path": "data/images/ambiguous/014.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "warning",
+      "expected_issue_types": ["empty_shelf"],
+      "expected_severity": "low",
+      "expected_fill_rate_range": [0.20, 0.60],
+      "notes": "Loja de café de especialidade com dois expositores de madeira natural em pinho claro. Cada prateleira tem apenas três a seis pacotes de café artesanal com muito espaço vazio entre eles — sacos em papel kraft branco e colorido, caixas pequenas de marcas como Detour e Honeland. À esquerda há outro expositor com cafeteiras Chemex em madeira. O espaçamento amplo entre produtos é intencional e faz parte da estética minimalista da loja, não representa rutura de stock."
+    },
+    {
+      "image_path": "data/images/ambiguous/040.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "ok",
+      "expected_issue_types": [],
+      "expected_severity": null,
+      "expected_fill_rate_range": [0.80, 1.0],
+      "notes": "Loja de produtos naturais e orgânicos com um expositor angular revestido de vegetação verde densa — plantas vivas ou decoração vegetal que cobre o exterior do módulo e parte do teto. As prateleiras metálicas estão bem cheias com sacos e embalagens de produtos naturais, grãos, frutos secos e conservas em tonalidades quentes (bege, laranja, vermelho). A marca Mádara é visível na parede esquerda. A vegetação decorativa não é uma anomalia operacional.Fotografia com algum desfoque e iluminação irregular."
+    },
+    {
+      "image_path": "data/images/ambiguous/sku_test_1771.jpg",
+      "zone_id": "Z_EVAL",
+      "expected_overall_status": "ok",
+      "expected_issue_types": [],
+      "expected_severity": null,
+      "expected_fill_rate_range": [0.70, 1.0],
+      "notes": "Corredor de refrigerantes fotografado com a câmara em movimento, resultando numa imagem completamente desfocada. São visíveis garrafas e latas de Pepsi (azul), 7-Up e outros refrigerantes coloridos nas prateleiras, que aparentam estar bem cheias. A desfocagem impede a leitura de rótulos e a avaliação de detalhes, mas não existe nenhum problema de stock ou organização visível — a anomalia é apenas da qualidade da imagem."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "inspection_id": "INS_194B3D7F13D0",
+  "timestamp": "2026-06-13T00:01:57Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\empty_shelf\\024.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "quarta prateleira a contar de cima, lado direito",
+      "severity": "medium",
+      "description": "Grande espaço vazio na metade direita da prateleira, sem qualquer produto exposto.",
+      "confidence": 0.98,
+      "affected_area_pct": 0.15
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "empty_shelf",
+      "location": "prateleira inferior, centro-direito e extremidade direita",
+      "severity": "medium",
+      "description": "Espaços vazios visíveis entre as marcas de cereais e na extremidade direita da prateleira inferior.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.12
+    }
+  ],
+  "shelf_fill_rate": 0.78,
+  "products_detected": [
+    "Cereais de pequeno-almoço (Chex, Cheerios, Life, Wheaties, Rice Krispies, Crispix)"
+  ],
+  "model_reasoning": "As duas prateleiras superiores apresentam-se totalmente repostas e organizadas. Contudo, detetam-se falhas graves de stock (espaços vazios) na quarta prateleira (lado direito) e na prateleira inferior (centro e lado direito). O fill rate global estimado é de aproximadamente 78%, o que classifica o estado geral como warning.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

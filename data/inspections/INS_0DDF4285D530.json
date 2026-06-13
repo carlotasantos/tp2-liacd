@@ -1,0 +1,20 @@
+{
+  "inspection_id": "INS_0DDF4285D530",
+  "timestamp": "2026-06-13T00:02:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\040.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.92,
+  "products_detected": [
+    "produtos alimentares embalados",
+    "massas",
+    "cereais",
+    "frutos secos",
+    "produtos de mercearia biológica"
+  ],
+  "model_reasoning": "A prateleira apresenta-se bem organizada, com os produtos alinhados e uma ocupação visual elevada em todos os níveis. Não foram detetadas falhas de stock significativas, produtos danificados ou etiquetas em falta que comprometam a experiência de compra.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

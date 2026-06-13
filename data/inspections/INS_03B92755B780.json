@@ -1,0 +1,36 @@
+{
+  "inspection_id": "INS_03B92755B780",
+  "timestamp": "2026-06-13T00:03:09Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\empty_shelf\\025.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "prateleira superior, lado esquerdo",
+      "severity": "low",
+      "description": "Garrafa de Coca-Cola tombada horizontalmente sobre a prateleira.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.02
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "empty_shelf",
+      "location": "prateleira central, lado esquerdo",
+      "severity": "medium",
+      "description": "Espaço vazio significativo na prateleira central, onde deveriam estar produtos.",
+      "confidence": 0.85,
+      "affected_area_pct": 0.2
+    }
+  ],
+  "shelf_fill_rate": 0.82,
+  "products_detected": [
+    "refrigerantes",
+    "bebidas"
+  ],
+  "model_reasoning": "A prateleira apresenta um bom nível de stock geral, mas com uma garrafa tombada na prateleira superior e uma lacuna de stock visível na prateleira central (lado esquerdo). O fill rate situa-se ligeiramente abaixo do ideal, justificando o estado warning.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

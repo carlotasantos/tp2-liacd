@@ -1,0 +1,17 @@
+{
+  "inspection_id": "INS_B63BEDCDBFA1",
+  "timestamp": "2026-06-13T00:03:08Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\005.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.98,
+  "products_detected": [
+    "conservas",
+    "atum"
+  ],
+  "model_reasoning": "Prateleira de conservas extremamente bem organizada e com elevado nível de stock. Não foram detetadas ruturas, produtos danificados ou desalinhamentos significativos. A visibilidade das etiquetas de preço é consistente em toda a extensão.",
+  "strategy": "few_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}

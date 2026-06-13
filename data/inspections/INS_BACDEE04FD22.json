@@ -1,0 +1,36 @@
+{
+  "inspection_id": "INS_BACDEE04FD22",
+  "timestamp": "2026-06-13T00:03:05Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\ambiguous\\014.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "prateleira inferior esquerda",
+      "severity": "medium",
+      "description": "Espaço vazio significativo na prateleira inferior esquerda, sugerindo falta de stock ou desorganização.",
+      "confidence": 0.95,
+      "affected_area_pct": 0.4
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "misaligned",
+      "location": "prateleira superior esquerda",
+      "severity": "low",
+      "description": "Os decantadores de café estão desalinhados e ocupam apenas uma parte da prateleira, deixando muito espaço vazio.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.2
+    }
+  ],
+  "shelf_fill_rate": 0.75,
+  "products_detected": [
+    "café em grão",
+    "acessórios de café (decantadores)"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização estética, mas com um fill rate moderado devido a espaços vazios intencionais ou falta de stock. Identifiquei uma área vazia na prateleira inferior esquerda e um desalinhamento nos acessórios da prateleira superior esquerda. A classificação 'warning' reflete a necessidade de reposição ou reorganização para otimizar o espaço disponível.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

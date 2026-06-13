@@ -1,0 +1,67 @@
+{
+  "queries": [
+    {
+      "query": "Quais inspeções identificaram prateleiras com stock em falta ou espaços vazios significativos?",
+      "relevant_ids": [
+        "INS_8BA8513AA4ED",
+        "INS_194B3D7F13D0",
+        "INS_A342EE34F7B6",
+        "INS_1556FF55281E",
+        "INS_4D61924E0F68",
+        "INS_DF1A8EDF7215",
+        "INS_2580B56180FF",
+        "INS_BCD44ECAE3B7",
+        "INS_64D66616DD7B"
+      ]
+    },
+    {
+      "query": "Que inspeções detetaram problemas de desalinhamento de produtos nas prateleiras?",
+      "relevant_ids": [
+        "INS_672210BCAC89",
+        "INS_4356316D4D3E",
+        "INS_6A2BBC2B43A9",
+        "INS_6D837656F970",
+        "INS_5C9864CB304D",
+        "INS_34D6904132E0",
+        "INS_C3CFBBA7C411",
+        "INS_CC50656FCE0B",
+        "INS_028F996D8FC5"
+      ]
+    },
+    {
+      "query": "Houve inspeções com produtos mal posicionados ou com código de barras virado para o cliente?",
+      "relevant_ids": [
+        "INS_672210BCAC89",
+        "INS_6D837656F970",
+        "INS_34D6904132E0",
+        "INS_42678D686F98",
+        "INS_9F0C0CC91BDC",
+        "INS_028F996D8FC5"
+      ]
+    },
+    {
+      "query": "Quais inspeções encontraram a zona em bom estado sem qualquer problema?",
+      "relevant_ids": [
+        "INS_F44ACF437578",
+        "INS_B63BEDCDBFA1",
+        "INS_03A065272183",
+        "INS_46D417F0C27D",
+        "INS_B7504DAFA2A8",
+        "INS_249365D81D9C",
+        "INS_01CD37DB7AB4",
+        "INS_0DDF4285D530",
+        "INS_394CA856BB54",
+        "INS_852D5B421A46",
+        "INS_06D36CF1C65E"
+      ]
+    },
+    {
+      "query": "Qual inspeção envolveu produtos de café como Noblesse ou Nescafé Gold?",
+      "relevant_ids": [
+        "INS_6A2BBC2B43A9",
+        "INS_9F0C0CC91BDC",
+        "INS_028F996D8FC5"
+      ]
+    }
+  ]
+}

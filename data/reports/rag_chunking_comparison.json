@@ -1,0 +1,226 @@
+{
+  "k": 3,
+  "n_inspections": 8,
+  "n_queries": 6,
+  "embedder_kind": "sentence-transformers",
+  "store_kind": "chromadb",
+  "metrics": {
+    "inspection_summary": {
+      "recall_at_3": 0.833,
+      "hits": 5,
+      "n_queries": 6
+    },
+    "issue_chunks": {
+      "recall_at_3": 0.833,
+      "hits": 5,
+      "n_queries": 6
+    }
+  },
+  "per_query": [
+    {
+      "query": "Quando houve prateleira vazia na zona Z_S1?",
+      "expected": [
+        "INS_20250603_150000_003"
+      ],
+      "strategies": {
+        "inspection_summary": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250603_150000_003",
+            "INS_20250601_100000_002"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::summary",
+            "INS_20250603_150000_003::summary",
+            "INS_20250601_100000_002::summary"
+          ],
+          "hit": true
+        },
+        "issue_chunks": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250603_150000_003",
+            "INS_20250607_090500_008"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::normal",
+            "INS_20250603_150000_003::ISS_001",
+            "INS_20250607_090500_008::ISS_001"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "query": "Que inspeção teve problema de planograma na zona Z_S3?",
+      "expected": [
+        "INS_20250604_113000_004"
+      ],
+      "strategies": {
+        "inspection_summary": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250601_100000_002",
+            "INS_20250603_150000_003"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::summary",
+            "INS_20250601_100000_002::summary",
+            "INS_20250603_150000_003::summary"
+          ],
+          "hit": false
+        },
+        "issue_chunks": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250605_173000_005",
+            "INS_20250607_090500_008"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::normal",
+            "INS_20250605_173000_005::ISS_001",
+            "INS_20250607_090500_008::ISS_001"
+          ],
+          "hit": false
+        }
+      }
+    },
+    {
+      "query": "Houve produto danificado na zona Z_S2?",
+      "expected": [
+        "INS_20250605_173000_005"
+      ],
+      "strategies": {
+        "inspection_summary": {
+          "retrieved_inspection_ids": [
+            "INS_20250605_173000_005",
+            "INS_20250603_150000_003",
+            "INS_20250601_100000_002"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250605_173000_005::summary",
+            "INS_20250603_150000_003::summary",
+            "INS_20250601_100000_002::summary"
+          ],
+          "hit": true
+        },
+        "issue_chunks": {
+          "retrieved_inspection_ids": [
+            "INS_20250605_173000_005",
+            "INS_20250607_090500_008",
+            "INS_20250601_100000_002"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250605_173000_005::ISS_001",
+            "INS_20250607_090500_008::ISS_001",
+            "INS_20250601_100000_002::ISS_001"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "query": "Onde apareceu desalinhamento na zona Z_S4?",
+      "expected": [
+        "INS_20250602_140000_006",
+        "INS_20250606_121500_007"
+      ],
+      "strategies": {
+        "inspection_summary": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250603_150000_003",
+            "INS_20250602_140000_006"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::summary",
+            "INS_20250603_150000_003::summary",
+            "INS_20250602_140000_006::summary"
+          ],
+          "hit": true
+        },
+        "issue_chunks": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250603_150000_003",
+            "INS_20250602_140000_006"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::normal",
+            "INS_20250603_150000_003::ISS_001",
+            "INS_20250602_140000_006::ISS_001"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "query": "Qual inspeção mostra prateleira normal na zona Z_S1?",
+      "expected": [
+        "INS_20250601_090000_001"
+      ],
+      "strategies": {
+        "inspection_summary": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250601_100000_002",
+            "INS_20250603_150000_003"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::summary",
+            "INS_20250601_100000_002::summary",
+            "INS_20250603_150000_003::summary"
+          ],
+          "hit": true
+        },
+        "issue_chunks": {
+          "retrieved_inspection_ids": [
+            "INS_20250601_090000_001",
+            "INS_20250601_100000_002",
+            "INS_20250607_090500_008"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250601_090000_001::normal",
+            "INS_20250601_100000_002::ISS_001",
+            "INS_20250607_090500_008::ISS_001"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "query": "Quando houve produto tombado com severidade alta?",
+      "expected": [
+        "INS_20250606_121500_007"
+      ],
+      "strategies": {
+        "inspection_summary": {
+          "retrieved_inspection_ids": [
+            "INS_20250606_121500_007",
+            "INS_20250605_173000_005",
+            "INS_20250602_140000_006"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250606_121500_007::summary",
+            "INS_20250605_173000_005::summary",
+            "INS_20250602_140000_006::summary"
+          ],
+          "hit": true
+        },
+        "issue_chunks": {
+          "retrieved_inspection_ids": [
+            "INS_20250605_173000_005",
+            "INS_20250606_121500_007",
+            "INS_20250602_140000_006"
+          ],
+          "retrieved_chunk_ids": [
+            "INS_20250605_173000_005::ISS_001",
+            "INS_20250606_121500_007::ISS_001",
+            "INS_20250602_140000_006::ISS_001"
+          ],
+          "hit": true
+        }
+      }
+    }
+  ]
+}

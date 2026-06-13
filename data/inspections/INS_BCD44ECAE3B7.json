@@ -1,0 +1,29 @@
+{
+  "inspection_id": "INS_BCD44ECAE3B7",
+  "timestamp": "2026-06-13T00:02:14Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\empty_shelf\\011.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "fundo, centro-direita",
+      "severity": "low",
+      "description": "Espaço vazio na prateleira central, entre os produtos de caixa amarela e os recipientes de plástico.",
+      "confidence": 0.8,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.95,
+  "products_detected": [
+    "bolachas",
+    "biscoitos",
+    "snacks orgânicos",
+    "produtos de pastelaria embalados"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização excelente com uma ocupação muito elevada, superior a 95%. Identificou-se apenas uma pequena lacuna de stock na zona central do fundo, que não compromete a experiência de compra. O estado geral é classificado como 'ok' devido à alta disponibilidade de produto e organização visual consistente.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

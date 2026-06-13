@@ -1,0 +1,35 @@
+{
+  "inspection_id": "INS_4BF18C89DE40",
+  "timestamp": "2026-06-13T00:03:00Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\dirty_disorganized\\020.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "warning",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "empty_shelf",
+      "location": "quarta prateleira a contar de cima, lado esquerdo",
+      "severity": "medium",
+      "description": "Espaço vazio significativo entre as caixas de Golden Grahams e Total.",
+      "confidence": 0.9,
+      "affected_area_pct": 0.15
+    },
+    {
+      "issue_id": "ISS_002",
+      "type": "misaligned",
+      "location": "quarta prateleira a contar de cima, lado esquerdo",
+      "severity": "low",
+      "description": "Caixas de Nilla e Peanut Butter posicionadas de forma desorganizada/inclinada.",
+      "confidence": 0.85,
+      "affected_area_pct": 0.1
+    }
+  ],
+  "shelf_fill_rate": 0.85,
+  "products_detected": [
+    "Cereais de pequeno-almoço"
+  ],
+  "model_reasoning": "A prateleira apresenta uma organização geral boa, com a maioria dos produtos alinhados e stock completo. Identifiquei uma lacuna de stock na quarta prateleira e uma desorganização menor nas caixas laterais da mesma secção. O fill rate global é satisfatório, mas a presença de espaços vazios e desalinhamentos justifica um estado de aviso para reposição e organização.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

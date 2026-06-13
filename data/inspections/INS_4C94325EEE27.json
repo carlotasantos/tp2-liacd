@@ -1,0 +1,27 @@
+{
+  "inspection_id": "INS_4C94325EEE27",
+  "timestamp": "2026-06-13T00:02:10Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\005.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [
+    {
+      "issue_id": "ISS_001",
+      "type": "misaligned",
+      "location": "segunda prateleira a contar de cima, zona central",
+      "severity": "low",
+      "description": "algumas latas da marca Calvo estão ligeiramente desalinhadas em relação à face da prateleira",
+      "confidence": 0.8,
+      "affected_area_pct": 0.05
+    }
+  ],
+  "shelf_fill_rate": 0.98,
+  "products_detected": [
+    "conservas de atum",
+    "atum em lata"
+  ],
+  "model_reasoning": "A prateleira apresenta um nível de stock excelente, com quase todas as faces preenchidas e organizadas por marcas (Sardimar, Calvo, Pronto). Identifiquei apenas um ligeiro desalinhamento de algumas latas na segunda prateleira, que não compromete a experiência de compra. O fill rate global é superior a 95%, justificando a classificação 'ok'.",
+  "strategy": "cot_visual",
+  "from_cache": true,
+  "json_parse_ok": true
+}

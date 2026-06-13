@@ -1,0 +1,18 @@
+{
+  "inspection_id": "INS_F44ACF437578",
+  "timestamp": "2026-06-13T00:01:57Z",
+  "image_path": "C:\\Users\\carlo\\Licenciatura\\3_ano\\2_semestre\\IMLE\\tp2\\tp2\\data\\images\\normal\\005.jpg",
+  "zone_id": "Z_EVAL",
+  "overall_status": "ok",
+  "issues": [],
+  "shelf_fill_rate": 0.98,
+  "products_detected": [
+    "atum em lata",
+    "sardinhas em lata",
+    "conservas de peixe"
+  ],
+  "model_reasoning": "A prateleira encontra-se totalmente abastecida e organizada, com as latas de conserva perfeitamente alinhadas em pilhas uniformes. Não são visíveis falhas de stock (frentes vazias), produtos danificados ou desalinhamentos significativos. As etiquetas de preço estão presentes e bem posicionadas ao longo de todas as prateleiras.",
+  "strategy": "zero_shot",
+  "from_cache": true,
+  "json_parse_ok": true
+}
